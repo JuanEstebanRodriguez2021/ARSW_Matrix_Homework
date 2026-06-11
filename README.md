@@ -1,6 +1,6 @@
 # ARSW Matrix Homework -- Juan Esteban Rodriguez 
 
-A console-based simulation game inspired by The Matrix. Neo moves autonomously across a 10x10 board trying to reach a phone before the Agents catch him.
+A console-based simulation game inspired by The Matrix. Neo moves autonomously across a 8x8 board trying to reach a phone before the Agents catch him.
 
 ---
 

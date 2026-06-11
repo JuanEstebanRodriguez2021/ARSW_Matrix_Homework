@@ -38,7 +38,7 @@ public class Agent extends Thread {
             }
 
             try {
-                Thread.sleep(25000);
+                Thread.sleep(2000);
             } catch (InterruptedException e) {
                 interrupt();
                 break;

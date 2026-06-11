@@ -46,13 +46,13 @@ public class Matrix{
 
         if (destinationContent.equals(phoneSymbol) && characterSymbol.equals("N")) {
             drawBoard();
-            System.out.println("Neo ha escapado, ganaste");
+            System.out.println("Neo ha escapado");
             System.exit(0);
         }
  
         if (destinationContent.equals("N") && characterSymbol.startsWith("A")) {
             drawBoard();
-            System.out.println("Neo fue atrapado, perdiste");
+            System.out.println("Neo fue atrapado");
             System.exit(0);
         }
              

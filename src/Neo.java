@@ -53,7 +53,7 @@ public class Neo extends Thread{
             }
 
             try{
-                Thread.sleep(20000);
+                Thread.sleep(2000);
             }catch (InterruptedException e){
                 interrupt();
                 break;
